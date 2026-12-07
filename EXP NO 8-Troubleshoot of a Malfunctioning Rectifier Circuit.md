@@ -7,7 +7,11 @@
 
 
 ## tabulation
+<img width="935" height="1415" alt="image" src="https://github.com/user-attachments/assets/4f1b8e17-05bf-456f-ada1-dee19190a21a" />
 
-## attach graph sheet
+## calculation
+<img width="884" height="1585" alt="image" src="https://github.com/user-attachments/assets/f56f9d59-b316-4c5e-972c-5f7af23810b3" />
+<img width="877" height="1474" alt="image" src="https://github.com/user-attachments/assets/7d0f28e2-4076-4221-ab09-2f29cbb66411" />
 
 ## result
+<img width="1463" height="1600" alt="image" src="https://github.com/user-attachments/assets/dba52dcd-c863-4e85-ba00-a4ae3ef43463" />
