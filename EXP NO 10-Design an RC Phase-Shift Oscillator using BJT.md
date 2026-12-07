@@ -8,10 +8,11 @@
 <img width="540" height="138" alt="image" src="https://github.com/user-attachments/assets/37828781-c043-496d-9cbf-caafe7d24c44" />
 
 
-## tabulation
+## Circuit Diagram
+<img width="1039" height="1600" alt="image" src="https://github.com/user-attachments/assets/66c4b6df-3590-4e0e-8125-a6bc8e390872" />
 
-## output graph sheet
-
-## calculation
+## output Graph
+<img width="1195" height="1599" alt="image" src="https://github.com/user-attachments/assets/8921bec9-f349-4f20-ac7f-1f4fd03ecff5" />
 
 ## result
+<img width="1311" height="1580" alt="image" src="https://github.com/user-attachments/assets/27dacbc7-5dfa-4d27-8b0b-5adf11d9cc00" />
